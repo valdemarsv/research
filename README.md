@@ -55,7 +55,7 @@ S. Kafle, J. Vykopal, **V. Švábenský** | ACM SIGCSE \
   &nbsp;<img width="14" src="img/articleC.png"> 
 [[bib]](https://github-link.vercel.app/api?ghUrl=https://github.com/valdemarsv/research/blob/master/references.bib&q=Kafle2027rubric)
 [[preprint]](https://arxiv.org/pdf/2611.01785)
-[[platform]](https://inject.muni.cz/) 
+[[data and code]](https://gitlab.fi.muni.cz/cybersec/papers/2027-sigcse-rubric-based-assessment) 
 
 ### 2026
 
@@ -65,6 +65,7 @@ J. Vykopal, P. Čeleda, M. Horák, **V. Švábenský** | IEEE FIE \
   &nbsp;<img width="14" src="img/articleC.png"> 
 [[bib]](https://github-link.vercel.app/api?ghUrl=https://github.com/valdemarsv/research/blob/master/references.bib&q=Vykopal2026technology)
 [[preprint]](https://arxiv.org/pdf/2607.28179)
+[[slides]](https://is.muni.cz/publication/2583622/2026-FIE-tabletop-exercises-cybersecurity-education-lessons-learned-slides.pdf) 
 [[platform]](https://inject.muni.cz/) 
 
 * [49] 
@@ -73,6 +74,7 @@ J. Vykopal, P. Čeleda, M. Horák, **V. Švábenský** | IEEE FIE \
   &nbsp;<img width="14" src="img/articleC.png"> 
 [[bib]](https://github-link.vercel.app/api?ghUrl=https://github.com/valdemarsv/research/blob/master/references.bib&q=Svabensky2026assessment)
 [[preprint]](https://arxiv.org/pdf/2607.19209)
+[[slides]](https://is.muni.cz/publication/2583621/2026-FIE-team-problem-solving-assessment-slides.pdf) 
 [[data]](https://zenodo.org/records/21396276)
 [[code]](https://gitlab.fi.muni.cz/inject/papers/2026-fie-assessment) 
 
