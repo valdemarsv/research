@@ -13,9 +13,9 @@
 
 | Scientific database                                                                       | Citations | h-index | Profile ID and link |
 | ----------------------------------------------------------------------------------------- | --------- | ------- | --------------------------------------------------------------------------------------------- |
-| <img width="16" src="https://cdn.simpleicons.org/googlescholar">&nbsp; Google Scholar     |      1443 |      20 | [CSMVlf0AAAAJ](https://scholar.google.com/citations?user=CSMVlf0AAAAJ&hl=en)                  |
-| <img width="16" src="https://cdn.simpleicons.org/scopus">&nbsp; Scopus                    |       717 |      14 | [57215670820](https://www.scopus.com/authid/detail.uri?authorId=57215670820)                  |
-| <img width="16" src="https://cdn.simpleicons.org/clarivate">&nbsp; Web of Science         |       465 |      12 | [GPG-1431-2022](https://www.webofscience.com/wos/author/rid/GPG-1431-2022)                    |
+| <img width="16" src="https://cdn.simpleicons.org/googlescholar">&nbsp; Google Scholar     |      1512 |      21 | [CSMVlf0AAAAJ](https://scholar.google.com/citations?user=CSMVlf0AAAAJ&hl=en)                  |
+| <img width="16" src="https://cdn.simpleicons.org/scopus">&nbsp; Scopus                    |       734 |      14 | [57215670820](https://www.scopus.com/authid/detail.uri?authorId=57215670820)                  |
+| <img width="16" src="https://cdn.simpleicons.org/clarivate">&nbsp; Web of Science         |       490 |      12 | [GPG-1431-2022](https://www.webofscience.com/wos/author/rid/GPG-1431-2022)                    |
 
 * Other academic profiles:
 [ORCID](https://orcid.org/0000-0001-8546-280X), 
@@ -38,14 +38,24 @@
 
 ## Published peer-reviewed papers
 
-* **50 publications** total — **24x leading author**, published with **75 distinct co-authors**
+* **51 publications** total — **24x leading author**, published with **75 distinct co-authors**
   * <img width="14" src="img/articleJ.png"> **10 journal papers** in international WoS-indexed journals
-  * <img width="14" src="img/articleC.png"> **32 conference papers** in proceedings of international ICORE-ranked conferences
+  * <img width="14" src="img/articleC.png"> **33 conference papers** in proceedings of international ICORE-ranked conferences
   * <img width="14" src="img/articleP.png"> **8 conference poster papers** in proceedings of international ICORE-ranked conferences
 * *Each paper title links to the official publisher's version. Please use [`references.bib`](references.bib) to cite.*
 * | 🏆 | 🏅 | ⭐ | 🚀 | &nbsp;<img width="14" src="https://cdn.simpleicons.org/openaccess"> |
   | --- | --- | --- | --- | --- |
   | Best Paper Award | Best Paper Nominee | Featured | Highly cited | Open access |
+
+### 2027
+
+* [51] 
+(in press) **Rubric-Based Assessment of Student Reports Using Small Language Models** \
+S. Kafle, J. Vykopal, **V. Švábenský** | ACM SIGCSE \
+  &nbsp;<img width="14" src="img/articleC.png"> 
+[[bib]](https://github-link.vercel.app/api?ghUrl=https://github.com/valdemarsv/research/blob/master/references.bib&q=Kafle2027rubric)
+[[preprint]](https://arxiv.org/pdf/2611.01785)
+[[platform]](https://inject.muni.cz/) 
 
 ### 2026
 
