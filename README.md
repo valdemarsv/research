@@ -60,7 +60,7 @@ S. Kafle, J. Vykopal, **V. Švábenský** | ACM SIGCSE \
 ### 2026
 
 * [50] 
-(in press) **Technology-Enhanced Tabletop Exercises for Cybersecurity Education: Lessons Learned** \
+[**Technology-Enhanced Tabletop Exercises for Cybersecurity Education: Lessons Learned**](https://ieeexplore.ieee.org/document/11807315) \
 J. Vykopal, P. Čeleda, M. Horák, **V. Švábenský** | IEEE FIE \
   &nbsp;<img width="14" src="img/articleC.png"> 
 [[bib]](https://github-link.vercel.app/api?ghUrl=https://github.com/valdemarsv/research/blob/master/references.bib&q=Vykopal2026technology)
@@ -69,7 +69,7 @@ J. Vykopal, P. Čeleda, M. Horák, **V. Švábenský** | IEEE FIE \
 [[platform]](https://inject.muni.cz/) 
 
 * [49] 
-(in press) **Assessment in Team Problem-Solving Exercises in Computing Education** \
+[**Assessment in Team Problem-Solving Exercises in Computing Education**](https://ieeexplore.ieee.org/document/11807073) \
 **V. Švábenský**, J. Vykopal, S. Leelaluk, P. Čeleda, F. Okubo, A. Shimada | IEEE FIE \
   &nbsp;<img width="14" src="img/articleC.png"> 
 [[bib]](https://github-link.vercel.app/api?ghUrl=https://github.com/valdemarsv/research/blob/master/references.bib&q=Svabensky2026assessment)
