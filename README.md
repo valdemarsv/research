@@ -118,7 +118,8 @@ Q. Liu, L. Li, **V. Švábenský**, C. Borchers, M. Khalil | LAK \
 R. Motschnig, D. Dolezal, **V. Švábenský**, K. Palubová, M. Silber | ACM TOCE \
   &nbsp;<img width="14" src="img/articleJ.png"> 
 [[bib]](https://github-link.vercel.app/api?ghUrl=https://github.com/valdemarsv/research/blob/master/references.bib&q=Motschnig2026long)
-[[preprint]](https://is.muni.cz/publication/2556976/2026-TOCE-Long-term-Effects-Promoting-Communication-Soft-Skills-Higher-Computing-Education-paper.pdf) 
+[[preprint]](https://is.muni.cz/publication/2556976/2026-TOCE-Long-term-Effects-Promoting-Communication-Soft-Skills-Higher-Computing-Education-paper.pdf)
+[[course]](https://is.muni.cz/predmet/fi/PV206?lang=en)
 
 ### 2025
 
@@ -418,7 +419,8 @@ M. Gáliková, **V. Švábenský**, J. Vykopal | ACM SIGCSE \
 R. Motschnig, M. Silber, **V. Švábenský** | IEEE FIE \
   &nbsp;<img width="14" src="img/articleC.png"> 
 [[bib]](https://github-link.vercel.app/api?ghUrl=https://github.com/valdemarsv/research/blob/master/references.bib&q=Motschnig2020how) 
-[[preprint]](https://arxiv.org/pdf/2101.00883)
+[[preprint]](https://arxiv.org/pdf/2101.00883) 
+[[course]](https://is.muni.cz/predmet/fi/PV206?lang=en)
 
 * [12] 
 [**Teaching Lab: Training Novice Computer Science Teachers**](https://dl.acm.org/doi/10.1145/3341525.3393967) \
