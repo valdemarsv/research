@@ -373,7 +373,6 @@ J. Vykopal, P. Čeleda, P. Seda, **V. Švábenský**, D. Tovarňák | IEEE 
 [[video]](https://www.youtube.com/watch?v=lI5HTjHVPd8) 
 [[platform 1]](https://crp.kypo.muni.cz/) 
 [[platform 2]](https://gitlab.ics.muni.cz/muni-kypo-csc/cyber-sandbox-creator) 
-[[documentation]](https://docs.crp.kypo.muni.cz/) 
 
 * [17] 
 [**Reinforcing Cybersecurity Hands-on Training With Adaptive Learning**](https://ieeexplore.ieee.org/document/9637252) \
